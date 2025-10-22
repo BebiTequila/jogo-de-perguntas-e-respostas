@@ -1,0 +1,89 @@
+[
+    {
+        "pergunta" : "Qual é o nome verdadeiro do Homem de Ferro?",
+        "opcoes" : [" Bruce Banner, Tony Stark, Steve Rogers,  Peter Parker"],
+        "correta" : 2,
+        "dica" : [" Ele é um gênio bilionário que herdou uma indústria de armas e criou uma armadura para se salvar."],
+        "valor" : 1000
+    },
+
+    {
+        "pergunta" :"Quem é o deus do trovão entre os Vingadores?",
+        "opcoes" : [" Loki, Thor, Hela, Odin"],
+        "correta" : 2,
+        "dica" : [" É de Asgard e tem um irmão famoso por suas mentiras."],
+        "valor" : 1000
+    },
+    {
+        "pergunta" : "Em Vingadores: Guerra Infinita (2018), qual Vingador tenta impedir Thanos de fechar a mão e usar a manopla em Titã?",
+        "opcoes" : ["Thor, Capitão América, Homem de ferro, Doutor Estranho"],
+        "correta" : 3,
+        "dica " : [" Ele é o líder tecnológico do grupo e o primeiro a enfrentar Thanos cara a cara."],
+        "valor" : 1000
+
+
+
+    },
+    {
+        "pergunta" : "Qual joia do infinito fica na testa do Visão?",
+        "opcoes" : [" Joia do Tempo, Joia da realidade, Joia da mente, Joia da alma"],
+        "correta" : 3,
+        "dica" : [" Essa joia é amarela e foi originalmente encontrada dentro do cetro de Loki."],
+        "valor" : 1000
+
+    },
+    {
+        "pergunta" : "Qual é o nome do escudo do Capitão América?",
+        "opcoes" : [" Escudo de Adamantium,  Escudo de Aço,  Escudo de Aço,  Escudo de Titânio"],
+        "correta" : 2,
+        "dica " : ["É feito de um metal quase indestrutível encontrado apenas em Wakanda."],
+        "valor" : 1000
+
+
+    },
+    {
+        "_coment" : "Perguntas médias que valem 5000 pontos.",  
+        "pergunta" : "Em qual cidade o Batman atua como vigilante?",
+        "opcoes" : ["Ghotam city, Central city, Metrópolis, Star city"],
+        "correta" : 1,
+        "dica" :["A cidade é repleta de criminalidade e sempre chove."],
+        "valor" : 5000
+
+
+    },
+    {
+        "pergunta" : "Qual desses heróis ganhou seus poderes após ser picado por um animal radioativo?",
+        "opcoes" : ["Batman, Homem-Aranha, Hulk, Capitão América"],
+        "correta" : 2,
+        "dica" :["Ele tem poderes que envolve aranhas."],
+        "valor" : 5000
+
+    },
+    {
+        "pergunta" : "Qual herói da Marvel é considerado o primeiro mutante conhecido da história, tendo vivido milhares de anos?",
+        "opcoes" : ["Magneto, Namor, Wolverine, Apocalipse"],
+        "correta" : 4,
+        "dica" :["Ele possui poderes envolvendo tecnologia."],
+        "valor" : 5000
+        
+    },
+    {
+        "_coment" : "Perguntas difíceis  que valem 10000 pontos.", 
+        "pergunta" : "Na DC Comics, qual desses heróis já empunhou o anel dos Lanternas Verdes?",
+        "opcoes" : ["Batman, Superman, Flash, Coringa"],
+        "correta" : 1,
+        "dica" :["Ele atua em gotham city."],
+        "valor" : 10000
+        
+    },
+    {
+        "pergunta" : "Nos quadrinhos da Marvel, qual é o nome verdadeiro do Pantera Negra?",
+        "opcoes" : ["T’Chaka, M’Baku, N’Jadaka, T’Challa"],
+        "correta" : 4,
+        "dica" :["Suas iniciais são: T e C."],
+        "valor" : 10000
+        
+    }
+    
+
+]
