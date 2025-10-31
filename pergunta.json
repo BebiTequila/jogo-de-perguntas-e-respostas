@@ -1,4 +1,4 @@
-[
+{  "Perguntas_Principais": [
     {
         "pergunta" : "Qual é o nome verdadeiro do Homem de Ferro?",
         "opcoes" : [" Bruce Banner, Tony Stark, Steve Rogers,  Peter Parker"],
@@ -20,9 +20,6 @@
         "correta" : 3,
         "dica " : [" Ele é o líder tecnológico do grupo e o primeiro a enfrentar Thanos cara a cara."],
         "valor" : 1000
-
-
-
     },
     {
         "pergunta" : "Qual joia do infinito fica na testa do Visão?",
@@ -30,60 +27,125 @@
         "correta" : 3,
         "dica" : [" Essa joia é amarela e foi originalmente encontrada dentro do cetro de Loki."],
         "valor" : 1000
-
     },
     {
         "pergunta" : "Qual é o nome do escudo do Capitão América?",
-        "opcoes" : [" Escudo de Adamantium,  Escudo de Aço,  Escudo de Aço,  Escudo de Titânio"],
-        "correta" : 2,
+        "opcoes" : [" Escudo de Adamantium,  Escudo de Aço,  Escudo de Vibranium,  Escudo de Titânio"],
+        "correta" : 3,
         "dica " : ["É feito de um metal quase indestrutível encontrado apenas em Wakanda."],
         "valor" : 1000
-
-
     },
     {
         "_coment" : "Perguntas médias que valem 5000 pontos.",  
-        "pergunta" : "Em qual cidade o Batman atua como vigilante?",
-        "opcoes" : ["Ghotam city, Central city, Metrópolis, Star city"],
+        "pergunta" : " Qual personagem diz: Eu sou inevitável?",
+        "opcoes" : ["Thanos, Lex Luthor, Coringa, Pinguim"],
         "correta" : 1,
-        "dica" :["A cidade é repleta de criminalidade e sempre chove."],
+        "dica" :["Essa frase é dita antes de ele tentar usar as Joias do Infinito"],
         "valor" : 5000
-
+    },
+    {
+        "pergunta" : "Em Vingadores: Ultimato (2019), quem é o primeiro a empunhar o Mjolnir além de Thor? ",
+        "opcoes" : ["Capitão América, Tony Stark, Hulk, Viúva Negra"],
+        "correta" : 1,
+        "dica" :["Quando ele levanta o martelo, até o próprio deus do trovão comemora."],
+        "valor" : 5000
 
     },
     {
-        "pergunta" : "Qual desses heróis ganhou seus poderes após ser picado por um animal radioativo?",
-        "opcoes" : ["Batman, Homem-Aranha, Hulk, Capitão América"],
+        "pergunta" : "Qual personagem é o guardião da Joia do Tempo em Doutor Estranho (2016)?",
+        "opcoes" : [" Wong, Ancião,  Mordo,  Kaecilius, "],
         "correta" : 2,
-        "dica" :["Ele tem poderes que envolve aranhas."],
+        "dica" :["Ela ensina ao Doutor Estranho como manipular o tempo."],
         "valor" : 5000
-
     },
     {
-        "pergunta" : "Qual herói da Marvel é considerado o primeiro mutante conhecido da história, tendo vivido milhares de anos?",
-        "opcoes" : ["Magneto, Namor, Wolverine, Apocalipse"],
-        "correta" : 4,
-        "dica" :["Ele possui poderes envolvendo tecnologia."],
-        "valor" : 5000
-        
-    },
-    {
-        "_coment" : "Perguntas difíceis  que valem 10000 pontos.", 
-        "pergunta" : "Na DC Comics, qual desses heróis já empunhou o anel dos Lanternas Verdes?",
-        "opcoes" : ["Batman, Superman, Flash, Coringa"],
+        "_coment" : "", 
+        "pergunta" : "Quem se sacrifica para obter a Joia da Alma em Guerra Infinita?",
+        "opcoes" : [" Gamora, Natasha, Vision,  Wanda"],
         "correta" : 1,
-        "dica" :["Ele atua em gotham city."],
+        "dica" :["Era filha adotiva de Thanos."],
         "valor" : 10000
-        
     },
     {
-        "pergunta" : "Nos quadrinhos da Marvel, qual é o nome verdadeiro do Pantera Negra?",
-        "opcoes" : ["T’Chaka, M’Baku, N’Jadaka, T’Challa"],
-        "correta" : 4,
-        "dica" :["Suas iniciais são: T e C."],
+        "pergunta" : "Quem destrói Thanos em Ultimato ?",
+        "opcoes" : ["Tony Stark, Steve Rogers, Thor,  Hulk"],
+        "correta" : 1,
+        "dica" :[" Usa a Manopla do Infinito."],
         "valor" : 10000
-        
     }
     
+], "Perguntas_secundarias": [
+    {
+        "pergunta" : "Quem é especialista em arco e flechas em Vingadores?",
+        "opcoes" : ["Gavião Arqueiro, Homem de ferro, Capitão América, Hulk"],
+        "correta" : 1,
+        "dica" :["Sempre mira com extrema precisão."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : " Qual Vingador consegue voar e lançar rajadas de energia das mãos?",
+        "opcoes" : ["Capitão América, Homem de ferro, Peter Quill, Gamora"],
+        "correta" : 2,
+        "dica" :["sa sua armadura tecnológica."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : "  Qual personagem tem garras retráteis feitas de Vibranium?",
+        "opcoes" : ["Capitão América, Homem de ferro, Pantera Negra, Gamora"],
+        "correta" : 3,
+        "dica" :["sa sua armadura tecnológica."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : "Quem empunha o escudo do Capitão América durante a batalha final?",
+        "opcoes" : ["Sam Wilsom, Steve rogers, Tony stark, Bucky Barnes"],
+        "correta" : 1,
+        "dica" :["Ele prova ser digno do escudo."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : " Quem destrói a Joia da Mente no final de Guerra Infinita?",
+        "opcoes" : [" Visão ,Wanda, Tony Stark, Thor"],
+        "correta" : 1,
+        "dica" :["Feito por suas próprias mãos para proteger o mundo."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : " Qual é o verdadeiro nome de Pantera Negra?",
+        "opcoes" : ["T’Challa, N’Jadaka, Erik Killmonger, M’Baku"],
+        "correta" : 1,
+        "dica" :[" Rei de Wakanda."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : "Quem se sacrifica para obter a Joia do Tempo?",
+        "opcoes" : ["Doutor Estranho, Wong, Mordo, Kaecilius"],
+        "correta" : 1,
+        "dica" :[" Protege o tempo do universo."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : "Qual Vingador possui super força e luta contra Thanos em Titan?",
+        "opcoes" : ["thor, Hulk, Capitão América, Homem de ferro"],
+        "correta" : 2,
+        "dica" :[" Protege o tempo do universo."],
+        "valor" : 2000
+    },
+    {
+        "pergunta" : "Quem lidera a equipe para resgatar a Joia da Alma?",
+        "opcoes" : ["Gamorra, Nebula, Tony Stark, Steve rogers"],
+        "correta" : 1,
+        "dica" :["Filha adotiva de Thanos."],
+        "valor" : 2000
 
-]
+    },
+    {
+        "pergunta" : " Qual personagem consegue manipular a mente dos outros?",
+        "opcoes" : ["Visão, Wanda, Loki, Ultrom"],
+        "correta" : 2,
+        "dica" :[" :Ela tem poderes de controle mental."],
+        "valor" : 2000
+    }
+  ]
+
+}
